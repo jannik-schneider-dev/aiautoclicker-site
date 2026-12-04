@@ -1,0 +1,3 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="b1c0843a-482c-4a4f-8d24-5876bfc03e87",_sentryDebugIdIdentifier="sentry-dbid-b1c0843a-482c-4a4f-8d24-5876bfc03e87")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "AI Autoclicker", version: "1.0.2"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return t.AdminScreen}});var t=r(d[0])},2312,[2601]);
