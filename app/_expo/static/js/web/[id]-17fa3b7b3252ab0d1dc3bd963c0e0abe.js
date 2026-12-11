@@ -1,3 +1,0 @@
-var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="a27c0a60-f137-42e5-a78c-0dab46e63e98",_sentryDebugIdIdentifier="sentry-dbid-a27c0a60-f137-42e5-a78c-0dab46e63e98")}catch(e){}
-var SENTRY_RELEASE;SENTRY_RELEASE={name: "AI Autoclicker", version: "1.0.2"};
-__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]),n=r(d[1]),c=r(d[2]);function u(){const u=(0,t.c)(2),{id:o}=(0,n.useLocalSearchParams)();let s;return u[0]!==o?(s=(0,c.jsx)(n.Redirect,{href:{pathname:"/cloud/[id]",params:{id:o}}}),u[0]=o,u[1]=s):s=u[1],s}},2373,[780,2005,291]);
