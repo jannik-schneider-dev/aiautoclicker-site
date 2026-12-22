@@ -156,3 +156,9 @@ body.lb-open { overflow: hidden; }
 .pair figure { margin: 0; min-width: 0; }
 .pair img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); }
 .pair figcaption { font-size: 14px; color: var(--soft); text-align: center; margin-top: 8px; }
+
+/* Graph view, cropped so the blocks stay readable on a phone */
+.graph { max-width: 400px; margin: 32px auto 0; text-align: center; }
+.graph p { color: var(--soft); margin: 0 0 14px; }
+.graph figure { margin: 0; }
+.graph img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); }
