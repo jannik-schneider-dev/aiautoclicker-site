@@ -34,17 +34,14 @@
   <div class="wrap">
     <section class="hero">
       <div class="play-top">
-        <!-- Play Store: when the app is live, replace the next line with:
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a> -->
-        <span class="btn btn-soon" aria-disabled="true">Coming soon to Google Play</span>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a>
       </div>
       <img class="hero-icon" src="img/icon-256.webp" alt="AI Autoclicker app icon" width="96" height="96" />
       <h1><span class="grad">Describe it.</span><br />The AI builds the script.</h1>
       <p class="lead">Add a few screenshots and say in one sentence what should happen. AI Autoclicker turns that into a script that finds buttons, images and text – and runs on your Android phone, on top of any app.</p>
       <div class="cta">
-        <!-- Play Store: when the app is live, replace the next line with:
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a> -->
-        <span class="btn btn-soon play-main" aria-disabled="true">Coming soon to Google Play</span>
+        <a class="btn play-main" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a>
+        <a class="btn btn-ghost" href="#demo">Try the example map</a>
         <a class="btn btn-ghost" href="#how">How it works</a>
       </div>
       <ul class="chips" aria-label="Highlights">
@@ -65,23 +62,16 @@
 
     <section id="demo" aria-labelledby="demo-h">
       <span class="eyebrow">A real example</span>
-      <h2 id="demo-h">See it in action</h2>
-      <p class="sub">One example from our tests: on the left what you give the AI, on the right the steps it built from it, shown in the app's editor. It is a real AI result; the app adds the waits and variable names. Tap a picture to enlarge it.</p>
-      <div class="pair zoom">
-        <figure><img src="img/shot-1.webp" alt="Create script screen with four screenshots added and a short description of what should happen" width="540" height="960" loading="lazy" decoding="async" /><figcaption>1 · You give it screenshots and a few sentences</figcaption></figure>
-        <figure><img src="img/shot-4.webp" alt="The script the AI built, as a list of steps in the editor: find and tap Start, wait, find every coin, tap each one" width="540" height="960" loading="lazy" decoding="async" /><figcaption>2 · It builds the steps – you can open and change each one</figcaption></figure>
-      </div>
-      <h3 class="shots-h" id="shots-h">More from the app</h3>
+      <h2 id="demo-h">Explore a whole script</h2>
+      <p class="sub">“Crystal Mine Auto” from our own test game: it taps the crystal, reads the numbers on screen, buys upgrades while they are affordable and collects the daily bonus when it pops up. Drag the map around and zoom in – it is drawn like the graph view in the app.</p>
+      <div id="graph-map" class="gv"><noscript><p class="note">The interactive map needs JavaScript.</p></noscript></div>
+      <h3 class="shots-h" id="shots-h">The app</h3>
       <div class="shots zoom" tabindex="0" aria-label="App screenshots, swipe sideways">
-        <figure><img src="img/shot-2.webp" alt="Floating bar recording taps and swipes over a test page" width="540" height="960" loading="lazy" decoding="async" /><figcaption>Record taps &amp; swipes</figcaption></figure>
-        <figure><img src="img/shot-3.webp" alt="Recognized elements and the screen map of a script" width="540" height="960" loading="lazy" decoding="async" /><figcaption>Finds buttons &amp; images</figcaption></figure>
-        <figure><img src="img/shot-5.webp" alt="Add step menu with recognition, logic and flow steps" width="540" height="960" loading="lazy" decoding="async" /><figcaption>Text, images, conditions</figcaption></figure>
-        <figure><img src="img/shot-6.webp" alt="Run log listing every step with its time and a number read from the screen" width="540" height="960" loading="lazy" decoding="async" /><figcaption>See what happened</figcaption></figure>
-      </div>
-      <div class="graph zoom">
-        <h3 class="shots-h">Your script as a graph</h3>
-        <p>Switch from the list to the graph to see steps, loops and branches in one picture. Tap a step to open it in the list.</p>
-        <figure><picture><source media="(min-width: 900px)" srcset="img/graph-en-wide.webp" width="1052" height="652" /><img src="img/graph-en.webp" alt="Graph view of a script: numbered step blocks connected by arrows, with a loop drawn back to its start" width="514" height="762" loading="lazy" decoding="async" /></picture></figure>
+        <figure><img src="img/app-en-1.webp" alt="Describe it, the AI builds it: screenshots and one sentence become a finished script" width="540" height="960" loading="lazy" decoding="async" /></figure>
+        <figure><img src="img/app-en-2.webp" alt="Record taps and swipes with the floating bar" width="540" height="960" loading="lazy" decoding="async" /></figure>
+        <figure><img src="img/app-en-3.webp" alt="A small floating bar runs your script over any app" width="540" height="960" loading="lazy" decoding="async" /></figure>
+        <figure><img src="img/app-en-4.webp" alt="Mark a button once and the script finds it again by its image" width="540" height="960" loading="lazy" decoding="async" /></figure>
+        <figure><img src="img/app-en-6.webp" alt="Conditions and loops: read numbers, compare them, repeat until done" width="540" height="960" loading="lazy" decoding="async" /></figure>
       </div>
     </section>
 
@@ -97,13 +87,16 @@
         <div class="feat"><span class="ic" aria-hidden="true">⏳</span><h3>Wait until</h3><p>Wait until an image or a button appears or disappears, or until a spot turns a color – instead of guessing pauses.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🔀</span><h3>Conditions &amp; loops</h3><p>If / else, repeat, while and “for each found” – compare numbers, check texts and images.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🧲</span><h3>Merge</h3><p>A ready-made step for merge boards that drags equal items onto each other.</p></div>
-        <div class="feat"><span class="ic" aria-hidden="true">🧮</span><h3>Variables</h3><p>Remember numbers and texts, read them from the screen and use them in any number field.</p></div>
+        <div class="feat"><span class="ic" aria-hidden="true">🧮</span><h3>Variables &amp; lists</h3><p>Remember numbers, texts, yes/no values and lists, read them from the screen and use them in any number field.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🧩</span><h3>Sub-tasks</h3><p>Call your other scripts as building blocks and pass values to them.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">⏰</span><h3>Schedule</h3><p>Start a script on the days and at the times you choose.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🛠️</span><h3>Run log &amp; repair with AI</h3><p>Every step with its time. The AI is not always right the first time – the log shows where, and one tap lets the AI repair it.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🌍</span><h3>Community scripts</h3><p>Use scripts other people made, try each one three times for free, or share your own.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">📱</span><h3>Floating bar</h3><p>Floats over any app: record, start, stop and edit right where you need it.</p></div>
         <div class="feat"><span class="ic" aria-hidden="true">🔓</span><h3>Root mode <span class="tag">optional</span></h3><p>On rooted phones: touches with your own pressure and finger size. Not needed for anything else.</p></div>
+        <div class="feat"><span class="ic" aria-hidden="true">🗺️</span><h3>Graph view</h3><p>Switch from the list to the graph and see steps, loops and branches in one picture.</p></div>
+        <div class="feat"><span class="ic" aria-hidden="true">💻</span><h3>In the browser</h3><p>Sign in to your account in the <a href="app/">web app</a> to look at and edit your scripts on a computer.</p></div>
+        <div class="feat"><span class="ic" aria-hidden="true">🌐</span><h3>15 languages</h3><p>The app and its manual speak your language – 15 to choose from.</p></div>
       </div>
     </section>
 
@@ -116,21 +109,21 @@
           <h3>Free, with ads</h3>
           <ul>
             <li>Record, build, edit and run as many scripts as you like</li>
-            <li>You start with <span class="coin">10 coins</span>. An AI script costs <span class="coin">10</span>, an AI repair <span class="coin">10</span>, complex mode <span class="coin">80</span></li>
+            <li>You start with <span class="coin">10 coins</span>. An AI script costs <span class="coin">10</span>, an AI repair <span class="coin">10</span> (<span class="coin">20</span> each from 1 January 2027), complex mode <span class="coin">80</span></li>
             <li>Get coins for free: <span class="coin">2</span> per ad video, <span class="coin">20</span> per friend you invite – or buy a coin pack</li>
             <li>Community scripts: <span class="coin">10 coins</span> each, three free tries first</li>
             <li>One schedule</li>
           </ul>
         </div>
         <div class="plan pro">
-          <h3>⭐ Pro <span class="tag">coming soon</span></h3>
+          <h3>⭐ Pro</h3>
           <ul>
-            <li>No ads</li>
-            <li>80 AI coins per 24 hours – e.g. 8 AI scripts or 1 complex one</li>
+            <li>No ads at all</li>
+            <li>80 AI coins per 24 hours – e.g. 8 AI scripts (4 from 2027) or 1 complex one</li>
             <li>All community scripts included</li>
             <li>Up to 30 schedules</li>
           </ul>
-          <p class="note">Pro will be a subscription through Google Play. It is not on sale yet.</p>
+          <p class="note">A subscription through Google Play: weekly, monthly or yearly. It renews until you cancel it, any time in Google Play. The app shows the price for your country.</p>
         </div>
       </div>
     </section>
@@ -152,9 +145,7 @@
         <h2>Stop tapping the same thing over and over.</h2>
         <p class="sub" style="margin:8px auto 18px">Show it once – let your phone do the rest.</p>
         <div class="cta">
-          <!-- Play Store: when the app is live, replace the next line with:
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a> -->
-          <span class="btn btn-soon" aria-disabled="true">Coming soon to Google Play</span>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.jnik.aiautoclicker">Get it on Google Play</a>
         </div>
       </div>
     </section>
@@ -169,5 +160,6 @@
   <p class="credit">Hand in the logo: <a href="https://github.com/jdecked/twemoji">Twemoji</a> (© Twitter, Inc. and contributors), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, recolored and extended.</p>
 </footer>
 <script src="landing.js" defer></script>
+<script src="graph-demo.js" defer></script>
 </body>
 </html>
